@@ -35,14 +35,23 @@
 /* ===== BLUE SECTION ===== */
 
 .portfolio-blue {
-  width: 100vw;              /* FULL SCREEN WIDTH */
+  width: 100%;              /* FULL SCREEN WIDTH */
   background-color: #134a73;
   padding: 80px 0;
-  margin-left: calc(-50vw + 50%);
+  background-size: cover;
+  margin-left: calc(-50vw + 50%); 
   margin-top: -40px;
 }
 
-
+.portfolio-blue {
+  background-color: #134a73;
+  padding: 80px 0;
+  margin-top: -40px;
+  width: 100vw;
+  position: relative;
+  left: 50.55%;
+  transform: translateX(-50%);
+}
 .portfolio-wrapper {
   max-width: 1200px;
   margin: auto;
@@ -152,7 +161,6 @@
 
 /* Large Tablet / Small Laptop */
 @media (max-width: 1200px) {
-
   .portfolio-header {
     padding: 60px 40px;
   }
@@ -219,7 +227,8 @@
   }
 
   .portfolio-subtitle {
-    font-size: 16px;
+    font-size: 12px;
+    margin-bottom: 10px;
   }
 
   .app-title {

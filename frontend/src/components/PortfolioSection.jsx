@@ -7,8 +7,8 @@ export default function PortfolioSection() {
     <>
       {/* WHITE HEADER */}
       <section className="portfolio-header">
+        <span className="portfolio-icon">📁</span>
         <span className="portfolio-tag">PORTFOLIO</span>
-
         <h2 className="portfolio-title">
           The Successfully <span>Snabb</span> Businesses
         </h2>

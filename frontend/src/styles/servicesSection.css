@@ -74,6 +74,7 @@
 /* Tablet */
 @media (max-width: 992px) {
   .services {
+    max-width: 1000px;
     margin-top: 0;
     padding: 60px 0;
   }
@@ -100,6 +101,7 @@
 /* Mobile */
 @media (max-width: 576px) {
   .services-container {
+    max-width: 500px;
     grid-template-columns: 1fr;
     padding: 0 20px;
   }

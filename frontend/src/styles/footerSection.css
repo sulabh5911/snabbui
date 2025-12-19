@@ -112,7 +112,17 @@
   font-weight: 700;
   color: #0b3c66;
 }
+/* GOODFIRMS IMAGE BADGE */
+.goodfirms-badge {
+  width: 90px;              /* adjust if needed */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
 
+.goodfirms-badge:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
 /* BOTTOM */
 .footer-bottom {
   margin-top: 60px;
@@ -145,19 +155,23 @@
 }
 
 /* GREEN WHATSAPP CIRCLE */
-.whatsapp-fixed {
+/* .whatsapp-fixed {
   width: 60px;
   height: 60px;
+  background-color: #08d631;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   box-shadow: 0 12px 30px rgba(0,0,0,0.3);
   transition: 0.3s;
-}
+} */
 
 .whatsapp-fixed img {
-  width: 32px;
+    height: 80px;
+  width: 60px;
+  border-radius: 80%;
+  
 }
 
 /* HOVER EFFECT */
@@ -165,9 +179,104 @@
   transform: scale(1.08);
 }
 
-/* MOBILE: hide "Contact us" */
+@media (max-width: 1200px) {
+  .footer {
+    padding: 70px 40px 30px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+
+  .footer-logo {
+    width: 130px;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer {
+    padding: 60px 30px 30px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+
+  .footer-title {
+    font-size: 20px;
+  }
+
+  .footer ul li {
+    font-size: 15px;
+  }
+
+  .footer-socials img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-badges {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
 @media (max-width: 768px) {
-  .whatsapp-text {
-    display: none;
+  .footer {
+    padding: 50px 25px 25px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    text-align: left;
+  }
+
+  .footer-logo {
+    width: 120px;
+  }
+
+  .footer-socials {
+    gap: 12px;
+  }
+
+  .footer-badges {
+    justify-content: flex-start;
+  }
+
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+@media (max-width: 576px) {
+  .footer {
+    padding: 45px 20px 20px;
+  }
+
+  .footer-title {
+    font-size: 18px;
+  }
+
+  .footer ul li {
+    font-size: 14px;
+  }
+
+  .footer-socials img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .goodfirms-badge {
+    width: 80px;
+  }
+
+  .badge-text {
+    font-size: 11px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+    padding-top: 14px;
   }
 }

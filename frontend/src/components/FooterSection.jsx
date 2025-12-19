@@ -5,7 +5,9 @@ import instagram from "../assets/images/instagram.jpeg";
 import facebook from "../assets/images/facebook.jpeg";
 import linkedin from "../assets/images/linked.jpeg";
 import youtube from "../assets/images/youtube.jpeg";
-import whatsapp from "../assets/images/what.jpg";
+import whatsapp from "../assets/images/ww.png";
+import s from "../assets/images/s.svg";
+import g from "../assets/images/g.png";
 
 export default function FooterSection() {
   return (
@@ -27,6 +29,7 @@ export default function FooterSection() {
               <img src={instagram} alt="instagram" />
               <img src={linkedin} alt="linkedin" />
               <img src={youtube} alt="youtube" />
+              <img src={s} alt="youtube" />
             </div>
           </div>
 
@@ -65,10 +68,7 @@ export default function FooterSection() {
             </ul>
 
             <div className="footer-badges">
-              <div className="badge">
-                GoodFirms <br />
-                <span>PARTNER</span>
-              </div>
+              <img src={g} alt="GoodFirms Partner" className="goodfirms-badge" />
 
               <div className="badge-text">
                 TOP ECOMMERCE <br />
