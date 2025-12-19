@@ -1,0 +1,155 @@
+.hero {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center right;
+  padding: 30px 0 0 100px; /* navbar ke niche space */
+}
+
+/* MAIN CONTAINER */
+.hero-container {
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT TEXT */
+.hero-text {
+  max-width: 620px;
+}
+
+.hero-text h1 {
+  position: relative;
+  top: 100px;
+  font-size: 56px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #0b4a7a;
+}
+
+.green {
+  color: #2fb34a;
+}
+
+
+.hero-text p {
+  position: relative;
+  top: 100px;
+    font-family: "Inter", sans-serif;
+  font-size: 23px;
+  line-height: 1.75;
+  margin: 26px 0 32px;
+  color: #333;
+}
+
+/* BUTTON */
+.hero-btn {
+  position: relative;
+  top: 100px;
+  background: #7bb52d;
+  color: #fff;
+  border: none;
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background: #6aa327;
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+  position: relative;
+  top: 220px;
+  right: 380px;
+}
+
+.hero-image img {
+  max-height: 400px;
+  object-fit: contain;
+}
+/* Tablet */
+@media (max-width: 1200px) {
+  .hero {
+    padding: 120px 40px 0 40px;
+  }
+
+  .hero-container {
+    max-width: 100%;
+    padding: 0 30px;
+  }
+
+  .hero-image {
+    right: 0;
+    top: 160px;
+  }
+
+  .hero-image img {
+    max-height: 360px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 992px) {
+  .hero {
+    padding: 120px 20px 40px;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  .hero-image {
+    position: static;
+    margin-top: 40px;
+  }
+
+  .hero-image img {
+    max-height: 300px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .hero-text h1 {
+    position: relative;
+    top: 10px;
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    position: relative;
+    top: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-btn {
+    position: relative;
+    top: 10px;
+    padding: 12px 26px;
+    font-size: 15px;
+  }
+
+  .hero-image img {
+    max-height: 240px;
+  }
+}

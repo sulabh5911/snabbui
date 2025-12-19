@@ -1,0 +1,121 @@
+/* ===== SECTION ===== */
+.solutions-section {
+  padding: 90px 0;
+  background: #ffffff;
+}
+
+.solutions-container {
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 40px;
+}
+
+/* HEADER */
+.solutions-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.solutions-header h2 {
+  font-size: 44px;
+  color: #0b3c5d;
+  font-weight: 700;
+}
+
+.solutions-header h2 span {
+  color: #2fbf71;
+}
+
+.solutions-header p {
+  margin-top: 14px;
+  font-size: 22px;
+  color: #555;
+}
+
+/* CARDS GRID */
+.solutions-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.solution-card {
+  background: #144a73;
+  color: #ffffff;
+  padding: 40px 36px;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+  min-height: 260px;
+}
+
+.solution-card .icon {
+  font-size: 38px;
+  margin-bottom: 26px;
+}
+
+.solution-card h3 {
+  font-size: 26px;
+  color: #2fbf71;
+  margin-bottom: 14px;
+}
+
+.solution-card p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Laptop */
+@media (max-width: 1200px) {
+  .solutions-header h2 {
+    font-size: 40px;
+  }
+
+  .solutions-header p {
+    font-size: 20px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .solutions-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .solutions-section {
+    padding: 60px 0;
+  }
+
+  .solutions-container {
+    padding: 0 20px;
+  }
+
+  .solutions-header h2 {
+    font-size: 30px;
+  }
+
+  .solutions-header p {
+    font-size: 16px;
+  }
+
+  .solutions-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-card {
+    padding: 30px 26px;
+  }
+
+  .solution-card h3 {
+    font-size: 22px;
+  }
+
+  .solution-card p {
+    font-size: 16px;
+  }
+}

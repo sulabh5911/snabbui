@@ -1,0 +1,177 @@
+.why-section {
+  padding: 80px 60px;
+  background: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HEADING */
+.why-heading {
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.why-tag {
+  color: #2fbf71;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.why-heading h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #0b3c5d;
+  margin: 15px 0;
+}
+
+.why-heading h2 span {
+  color: #2fbf71;
+}
+
+.why-heading p {
+  color: #555;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* GRID */
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 520px);
+  gap: 28px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+/* CARD */
+.why-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* ICON */
+.why-card img {
+  width: 80px;
+  flex-shrink: 0;
+}
+
+/* CONTENT */
+.why-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITLE */
+.why-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0b3c5d;
+  margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+.why-card p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+/* BUTTON */
+.why-card button {
+  align-self: flex-start;
+  background: #7db928;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.why-card button:hover {
+  background: #6aa41f;
+}
+
+/* ================= RESPONSIVE ONLY ================= */
+
+/* Large Tablet / Small Laptop */
+@media (max-width: 1200px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 20px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .why-section {
+    padding: 70px 30px;
+  }
+
+  .why-heading h2 {
+    font-size: 34px;
+  }
+
+  .why-heading p {
+    font-size: 17px;
+  }
+
+  .why-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .why-card {
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .why-section {
+    padding: 60px 20px;
+  }
+
+  .why-tag {
+    font-size: 16px;
+  }
+
+  .why-heading h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .why-heading p {
+    font-size: 16px;
+  }
+
+  .why-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .why-card img {
+    width: 64px;
+  }
+
+  .why-card h3 {
+    font-size: 20px;
+  }
+
+  .why-card p {
+    font-size: 16px;
+  }
+
+  .why-card button {
+    align-self: center;
+  }
+}

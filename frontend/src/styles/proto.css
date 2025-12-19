@@ -1,0 +1,261 @@
+/* ===== WHITE HEADER ===== */
+
+.portfolio-header {
+  padding: 60px 100px;
+  background: #ffffff;
+}
+
+.portfolio-tag {
+  color: #2fbf71;
+  font-weight: 600;
+  font-family: sans-serif;
+  letter-spacing: 1px;
+}
+
+.portfolio-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0b3c5d;
+  margin-top: 10px;
+  
+}
+
+.portfolio-title span {
+  color: #2fbf71;
+}
+
+.portfolio-subtitle {
+  margin-top: 10px;
+  font-size: 20px;
+  /* margin-left: -40px; */
+  color: #555;
+  width: 100%;
+}
+
+/* ===== BLUE SECTION ===== */
+
+.portfolio-blue {
+  width: 100vw;              /* FULL SCREEN WIDTH */
+  background-color: #134a73;
+  padding: 80px 0;
+  margin-left: calc(-50vw + 50%);
+  margin-top: -40px;
+}
+
+
+.portfolio-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT CONTENT */
+
+.portfolio-left {
+  color: #ffffff;
+  max-width: 520px;
+}
+
+.app-title {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  letter-spacing: 1px;
+  font-size: 48px;
+  font-weight:bolder;
+  font-family: sans-serif;
+  /* margin-left: -70px; */
+}
+.tick-wrapper img {
+  width: 140px;        /* size like image */
+  height: 180px;
+  position: relative;
+  top: -6px;          /* 👈 thoda upar */
+}
+.app-title span {
+  color: #7ac943;
+}
+.app-title .tennis {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* PAL TEXT (SECOND IMAGE STYLE) */
+.app-title .pal {
+  color: #7ac943;
+  font-weight: 900;
+  position: relative;
+  top: 4px;               /* 👈 PAL thoda niche */
+}
+.app-desc {
+  margin-top: 20px;
+  font-size: 18px;
+  font-family: sans-serif;
+  /* margin-left: -70px; */
+  line-height: 1.8;
+}
+
+.available {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 70px;
+  /* margin-left: -70px; */
+  font-size: 30px;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 30px;
+  margin-top: 30px;
+  /* margin-left: -100px; */
+}
+
+.stats p {
+  margin: 0;
+}
+
+.stats strong {
+  font-size: 20px;
+}
+
+.divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* BUTTON */
+
+.contact-btn {
+  margin-top: 30px;
+  background: #7ac943;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* RIGHT IMAGE */
+
+.portfolio-right img {
+  max-height: 560px;
+  display: block;
+}
+/* ================= RESPONSIVE ONLY ================= */
+
+/* Large Tablet / Small Laptop */
+@media (max-width: 1200px) {
+
+  .portfolio-header {
+    padding: 60px 40px;
+  }
+
+  .portfolio-wrapper {
+    padding: 0 30px;
+    gap: 40px;
+  }
+
+  .app-title {
+    font-size: 42px;
+  }
+
+  .portfolio-right img {
+    max-height: 480px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .portfolio-header {
+    padding: 50px 30px;
+    text-align: center;
+  }
+
+  .portfolio-subtitle {
+    font-size: 18px;
+  }
+
+  .portfolio-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .portfolio-left {
+    max-width: 100%;
+  }
+
+  .available,
+  .stats {
+    justify-content: center;
+  }
+
+  .divider {
+    height: 30px;
+  }
+
+  .portfolio-right img {
+    margin-top: 40px;
+    max-height: 420px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+  .portfolio-header {
+    padding: 40px 20px;
+  }
+
+  .portfolio-title {
+    font-size: 26px;
+  }
+
+  .portfolio-subtitle {
+    font-size: 16px;
+  }
+
+  .app-title {
+    font-size: 32px;
+
+    justify-content: center;
+  }
+   .app-title .pal {
+    top: 2px;
+  }
+  .app-desc {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .available {
+    font-size: 22px;
+    margin-top: 40px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 22px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .portfolio-right img {
+    max-height: 300px;
+  }
+
+  .contact-btn {
+    width: 100%;
+    padding: 14px 0;
+  }
+}
